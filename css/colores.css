@@ -1,0 +1,98 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Times New Roman;
+}
+
+body{
+    background: #cce0ff; /* azul clarito suave */
+}
+
+/* Bordes azul oscuro */
+header, nav, section, article, aside, footer, .contenedor{
+    border: 3px solid #003366;
+    margin: 5px;
+}
+
+/* Header */
+header{
+    padding: 15px;
+}
+
+nav{
+    padding: 10px;
+}
+
+/* Seccion 1 */
+.seccion1{
+    height: 120px;
+    padding: 20px;
+}
+
+/* Contenedor */
+.contenedor{
+    display: flex;
+}
+
+/* Seccion 2 (izquierda) */
+.seccion2{
+    width: 70%;
+    padding: 10px;
+}
+
+/* Articulos */
+article{
+    height: 100px;
+    margin-bottom: 10px;
+    padding: 10px;
+}
+
+/* Aside (derecha) */
+aside{
+    width: 30%;
+    padding: 10px;
+}
+
+/* Footer */
+footer{
+    height: 80px;
+    padding: 20px;
+}
+/*aplico ancho al menu "Encabezado"*/
+nav{ 
+    padding:15px;
+    background: #3677E7;
+} 
+
+/*aplico ancho a las secciones "seccion-1"*/
+section{ 
+    padding:15px;
+    background: #F2F527;
+}section{ 
+    padding:15px;
+    background: #F2F527;
+}
+
+footer{
+    font-size:20px;
+    padding:20px;
+    height:70px;
+    background: #2DD6AF;
+}
+
+.articulo1{ 
+    padding:20px;
+    background: #2EF527;
+}
+
+.articulo2{ 
+    padding:20px;
+    background: #F52749;
+}
+
+.aside{ 
+    padding:10px;
+    height:250px;
+    background: #05700B;
+}
